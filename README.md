@@ -45,6 +45,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ---
 
+- [Fenn.sh](https://fenn.sh) - Runs buyer prompts across ChatGPT, Claude, Gemini, Perplexity and Grok on a schedule, logs brand mentions, competitors and cited URLs, and drafts page and FAQ fixes for the gaps.
 - [Otterly](https://otterly.ai) - AI search engine monitoring tool for tracking brand visibility and citations on ChatGPT, Perplexity, and Google AI Overviews.
 - [Peec AI](https://peec.ai) - Generative engine optimization tool measuring brand visibility, sentiment, and share of voice in LLM responses.
 - [Profound](https://www.tryprofound.com/) - Enterprise AI search optimization platform that tracks brand visibility, prompt volumes, and citations across answer engines.
