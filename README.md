@@ -30,6 +30,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
   
 ---
 
+- [AssetFeed](https://assetfeed.com) - Tracks mentions and discussions of crypto assets, stocks and companies; API and MCP server.
 - [Awario](https://awario.com) - Enterprise-level brand monitoring and social listening tool.
 - [Buska](https://buska.io) - Mentions monitoring with sentiment analysis.
 - [F5Bot](https://f5bot.com) - Simple, free keyword alerts for Reddit.
