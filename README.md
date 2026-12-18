@@ -68,6 +68,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Firecrawl](https://www.firecrawl.dev) - Web search and scraping API for AI agents, with company and people data through Firecrawl Alexandria.
 - [Geonode](https://geonode.com) - Residential and datacenter proxy network with REST API access for web scraping pipelines.
 - [PhantomBuster](https://phantombuster.com) - The standard for automating actions and scraping data from LinkedIn, Instagram, and Google Maps.
+- [Real Data](https://realdatahq.com/?utm_source=github&utm_campaign=launch1217_awesome_ai_lead_generation) - CSV lists of companies using a given technology, with rank, other tools, size band and a named decision maker where the company publishes one, plus a tech stack API and MCP server for AI agents.
 - [Vibe Prospecting](https://www.vibeprospecting.ai/) - AI-powered B2B prospecting platform for finding and enriching companies and decision-makers using natural-language prompts.
 
 ## Autonomous AI SDRs
