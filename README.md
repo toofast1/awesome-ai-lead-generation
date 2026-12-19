@@ -90,6 +90,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Lavender](https://lavender.ai) - AI email coach that grades your email copy inside Gmail/Outlook.
 - [Lemlist](https://lemlist.com) - Outreach tool that allows for personalized images and video in cold emails.
 - [Smartlead](https://smartlead.ai) - Cold email infrastructure focusing on deliverability and API automation.
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote MCP server to find B2B leads that match your ICP and draft LinkedIn and email outbound, with user approval before every message.
 
 ## LinkedIn & Multi-Channel Outreach
 *Tools that automate social selling, connection requests, and multichannel follow-up sequences.*
