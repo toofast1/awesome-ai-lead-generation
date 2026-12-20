@@ -111,6 +111,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 - [Bland AI](https://bland.ai) - Realistic AI phone calling agents that can handle complex conversations.
 - [Fireflies.ai](https://fireflies.ai) - While primarily a meeting recorder, it enriches CRM data by analyzing sentiment and action items from sales calls.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Synthflow](https://synthflow.ai) - No-code builder for AI voice assistants.
 - [Vapi](https://vapi.ai) - Voice AI infrastructure for developers to build voice assistants.
 - [Workforce Wave](https://www.workforcewave.com) - AI voice receptionist that answers inbound calls 24/7, books appointments, and captures leads for service businesses.
