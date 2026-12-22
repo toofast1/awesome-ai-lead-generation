@@ -97,6 +97,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Dripify](https://dripify.io) - Advanced LinkedIn automation tool for running smart multi-step lead gen funnels.
 - [HeyReach](https://heyreach.io) - Scales LinkedIn outreach safely using multiple sender accounts and centralized inboxes.
 - [Waalaxy](https://www.waalaxy.com) - Automated multi-channel sequences combining LinkedIn connection requests and cold emails.
+- [Autotouch AI](https://www.autotouch.ai) - AI-first sales engagement platform combining programmable Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line AI-native parallel dialer), 2-way Attio/HubSpot CRM sync, and a hosted MCP server.
 
 ## AI Video Outreach
 *AI video generation tools that dynamically personalize sales pitches with prospect names, websites, and custom avatars.*
