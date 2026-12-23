@@ -67,6 +67,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Clay](https://clay.com) - The spreadsheet that fills itself. Integrates 50+ data providers to enrich lead lists using AI.
 - [Firecrawl](https://www.firecrawl.dev) - Web search and scraping API for AI agents, with company and people data through Firecrawl Alexandria.
 - [Geonode](https://geonode.com) - Residential and datacenter proxy network with REST API access for web scraping pipelines.
+- [Maps Harvest](https://www.mapsharvest.com) - Turns a Google Maps search into a local business lead list with phone, website and rating, with an API, a Claude skill and an MCP connector.
 - [PhantomBuster](https://phantombuster.com) - The standard for automating actions and scraping data from LinkedIn, Instagram, and Google Maps.
 
 ## Autonomous AI SDRs
