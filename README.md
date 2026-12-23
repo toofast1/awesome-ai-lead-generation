@@ -76,6 +76,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [AiSDR](https://aisdr.com) - AI sales agent that scores leads and automates outbound conversations until a meeting is booked.
 - [Artisan](https://artisan.co) - AI B2B SDR platform (Ava) that consolidates lead data, personalized email writing, and automated booking.
 - [Regie.ai](https://www.regie.ai) - Autonomous prospecting agents that generate outbound sequences tailored to buyer personas.
+- [CRM for Agents](https://crmforagents.ai) - AI-assisted CRM for outbound sales teams and agents to manage leads, pipelines, and automated follow-ups.
+- [Uplift Sales](https://upliftsales.com.au) - B2B outbound sales and GTM agency building targeted cold email and LinkedIn pipeline for software teams.
 
 ## Cold Outreach & Email AI
 *The engine for sending emails at scale with high deliverability.*
