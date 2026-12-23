@@ -69,6 +69,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Geonode](https://geonode.com) - Residential and datacenter proxy network with REST API access for web scraping pipelines.
 - [PhantomBuster](https://phantombuster.com) - The standard for automating actions and scraping data from LinkedIn, Instagram, and Google Maps.
 - [Vibe Prospecting](https://www.vibeprospecting.ai/) - AI-powered B2B prospecting platform for finding and enriching companies and decision-makers using natural-language prompts.
+- [Website Email Extractor](https://apify.com/mcpkit/website-contact-scraper) - Reads company websites and returns the emails, phone numbers and social profiles they publish, one row per domain; AI agents can call it through Apify's MCP server.
 
 ## Autonomous AI SDRs
 *Autonomous sales agents that research accounts, write hyper-personalized pitches, and handle objections to book meetings.*
