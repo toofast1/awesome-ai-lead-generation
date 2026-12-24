@@ -100,6 +100,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 ## AI Video Outreach
 *AI video generation tools that dynamically personalize sales pitches with prospect names, websites, and custom avatars.*
 
+- [AI Video Leads](https://aivideoleads.com) - AI video lead generation for home-services contractors; exclusive postpaid leads, one client per city and trade, free calculators included.
 - [HeyGen](https://www.heygen.com) - Video AI platform that generates personalized video sales pitches at scale.
 - [Potion](https://www.sendpotion.com) - AI video generation platform specifically designed for B2B cold outreach campaigns.
 - [Sendspark](https://www.sendspark.com) - Dynamic AI video outreach tool that records custom backgrounds (prospect's site or LinkedIn) with personalized intros.
