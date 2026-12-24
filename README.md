@@ -56,6 +56,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [RB2B](https://www.rb2b.com) - De-anonymizes website visitors into verified LinkedIn profiles and pushes them to Slack/CRM in real-time.
 - [Snitcher](https://www.snitcher.com) - B2B website tracking that identifies the exact companies browsing your site and what pages they read.
 - [Warmly](https://warmly.ai) - Autonomous website visitor identification, live chat, and automated outreach pipeline.
+- [Wildcard](https://trywildcard.ai) - Identifies the humans and the buyers behind AI agents visiting your website, and links detected AI agents to the person who sent them.
 
 ## Data Scraping & Enrichment
 *Tools to turn a company name or profile into a verified email and data set.*
