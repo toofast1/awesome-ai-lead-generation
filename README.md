@@ -68,6 +68,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Firecrawl](https://www.firecrawl.dev) - Web search and scraping API for AI agents, with company and people data through Firecrawl Alexandria.
 - [Geonode](https://geonode.com) - Residential and datacenter proxy network with REST API access for web scraping pipelines.
 - [PhantomBuster](https://phantombuster.com) - The standard for automating actions and scraping data from LinkedIn, Instagram, and Google Maps.
+- [Skael API](https://api.skael.de/en/) - Lead list API and MCP server for AI assistants: finds German companies in the commercial register, Google Maps, job boards and imprints and returns decision-makers with verified emails.
 
 ## Autonomous AI SDRs
 *Autonomous sales agents that research accounts, write hyper-personalized pitches, and handle objections to book meetings.*
