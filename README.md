@@ -68,6 +68,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Firecrawl](https://www.firecrawl.dev) - Web search and scraping API for AI agents, with company and people data through Firecrawl Alexandria.
 - [Geonode](https://geonode.com) - Residential and datacenter proxy network with REST API access for web scraping pipelines.
 - [PhantomBuster](https://phantombuster.com) - The standard for automating actions and scraping data from LinkedIn, Instagram, and Google Maps.
+- [Website Tech Stack, Pricing & Contact Extractor](https://apify.com/0xnut6/apify-website-tech-contact-extractor) - Apify Actor that reads public company websites and returns the detected tech stack, pricing-page signals and publicly listed contact details.
 
 ## Autonomous AI SDRs
 *Autonomous sales agents that research accounts, write hyper-personalized pitches, and handle objections to book meetings.*
