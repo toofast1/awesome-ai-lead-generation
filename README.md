@@ -64,8 +64,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Apollo](https://apollo.io) - Massive database of B2B contacts with built-in enrichment features.
 - [Bright Data](https://brightdata.com) - Heavy-duty web data platform for large-scale extraction.
 - [Browse AI](https://browse.ai) - No-code web automation to extract data from any website and monitor changes.
-- [Clay](https://clay.com) - The spreadsheet that fills itself. Integrates 50+ data providers to enrich lead lists using AI.
-- [Firecrawl](https://www.firecrawl.dev) - Web search and scraping API for AI agents, with company and people data through Firecrawl Alexandria.
+- [Clay](https://clay.com) - The spreadsheet that fills itself. Integrates 50+ data providers to enrich lead lists using AI.- [DafTipul GTM & RAG Actors](https://daftipul-actors.pages.dev/) - Pay-per-event Apify Actors and remote MCP tools for live Shopify/WooCommerce store leads, B2B contact & tech-stack enrichment, and multi-ATS hiring intent signals.- [Firecrawl](https://www.firecrawl.dev) - Web search and scraping API for AI agents, with company and people data through Firecrawl Alexandria.
 - [Geonode](https://geonode.com) - Residential and datacenter proxy network with REST API access for web scraping pipelines.
 - [PhantomBuster](https://phantombuster.com) - The standard for automating actions and scraping data from LinkedIn, Instagram, and Google Maps.
 
