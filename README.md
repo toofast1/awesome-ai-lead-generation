@@ -32,6 +32,7 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 - [Awario](https://awario.com) - Enterprise-level brand monitoring and social listening tool.
 - [Buska](https://buska.io) - Mentions monitoring with sentiment analysis.
+- [Distrarc](https://distrarc.com) - Finds public posts where people ask for a product like yours, ranks them with AI, and drafts replies for approval.
 - [F5Bot](https://f5bot.com) - Simple, free keyword alerts for Reddit.
 - [GummySearch](https://gummysearch.com) - Audience research tool for Reddit to find communities and conversations.
 - [Syften](https://syften.com) - Monitors multiple communities (Slack, Discourse, Reddit) for keywords.
