@@ -49,6 +49,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 - [Peec AI](https://peec.ai) - Generative engine optimization tool measuring brand visibility, sentiment, and share of voice in LLM responses.
 - [Profound](https://www.tryprofound.com/) - Enterprise AI search optimization platform that tracks brand visibility, prompt volumes, and citations across answer engines.
 
+- [WareRushAI WRA B2B Wholesale Marketplace](https://warerushai.com/solutions/b2b-wholesale-marketplace) - AI-native European B2B wholesale marketplace connecting verified suppliers and retailers with live stock sync, structured GEO catalog data, and automated cross-border fulfillment.
+
 ## Website Visitor De-anonymization
 *Tools that identify the anonymous companies and people browsing your site to capture high-intent leads.*
 
